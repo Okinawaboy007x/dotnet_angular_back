@@ -15,10 +15,9 @@ public class AppDbContext : DbContext
         {
             entity.ToTable("ProductCodes");
             entity.HasKey(e => e.Id);
-            entity.Property(e => e.Id).UseIdentityColumn();
             entity.Property(e => e.Code).IsRequired().HasMaxLength(35);
             entity.HasIndex(e => e.Code).IsUnique();
-            entity.Property(e => e.CreatedAt).HasDefaultValueSql("GETDATE()");
+            entity.Property(e => e.CreatedAt).HasDefaultValueSql("CURRENT_TIMESTAMP");
         });
     }
 }
