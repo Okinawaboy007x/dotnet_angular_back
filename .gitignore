@@ -1,0 +1,68 @@
+## .NET / C# ##
+
+# Build outputs
+bin/
+obj/
+out/
+publish/
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+!**/packages/build/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Publish output
+**/publish/
+**/dist/
+
+# Entity Framework migrations (เก็บไว้เฉพาะ Migrations folder แต่ ignore snapshot ชั่วคราว)
+# ถ้าต้องการ ignore migrations ทั้งหมดให้ uncomment บรรทัดด้านล่าง
+# **/Migrations/
+
+# Logs
+*.log
+logs/
+
+# Environment / Secrets
+appsettings.Development.json
+appsettings.Local.json
+*.pfx
+*.p12
+secrets.json
+.env
+.env.*
+
+# Test results
+TestResults/
+*.trx
+*.coveragexml
+coverage/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
